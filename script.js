@@ -36,3 +36,24 @@ document.querySelectorAll(".btn").forEach(button => {
 
 console.log("POWER FITNESS WEBSITE LOADED!");
 
+
+// MEMBERSHIP REGISTRATION
+
+const membershipForm = document.getElementById("membershipForm");
+
+if (membershipForm) {
+    membershipForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = membershipForm.elements["name"].value;
+
+        alert(
+            "Thank you " + name +
+            "! Your registration form is ready."
+        );
+
+        membershipForm.reset();
+    });
+}
+
+
